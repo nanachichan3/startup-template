@@ -1,0 +1,17 @@
+{
+  "name": "@startup-template/configurations",
+  "version": "0.1.0",
+  "description": "Configuration defaults and brand settings for Startup Template",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc"
+  },
+  "dependencies": {
+    "zod": "^3.23.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.0",
+    "typescript": "^5.3.0"
+  }
+}
