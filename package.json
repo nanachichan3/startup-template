@@ -1,0 +1,33 @@
+{
+  "name": "startup-template",
+  "version": "0.1.0",
+  "description": "Startup Template - Production-ready foundation for AI startups",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "npm run dev --workspace=@startup-template/api",
+    "build": "npm run build --workspaces",
+    "test": "npm test --workspaces",
+    "lint": "npm run lint --workspaces",
+    "clean": "rm -rf node_modules apps/*/node_modules packages/*/node_modules",
+    "docker:up": "docker-compose up -d",
+    "docker:down": "docker-compose down",
+    "docker:logs": "docker-compose logs -f api"
+  },
+  "engines": {
+    "node": ">=22.0.0",
+    "npm": ">=10.0.0"
+  },
+  "keywords": [
+    "startup",
+    "template",
+    "ai",
+    "typescript",
+    "express"
+  ],
+  "license": "MIT",
+  "author": "Yev Rachkovan"
+}
